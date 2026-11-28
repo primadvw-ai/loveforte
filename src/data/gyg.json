@@ -1,0 +1,98 @@
+{
+ "_note": "Spazio In evidenza in collaborazione con GetYourGuide (affiliazione). Prezzi non indicati: si vedono su GetYourGuide.",
+ "partnerId": "WYIJT6O",
+ "pricesChecked": null,
+ "themes": [
+  {
+   "q": "Forte dei Marmi",
+   "img": "/img/hero-2.jpg",
+   "cat": "spiagge",
+   "place": "Forte dei Marmi",
+   "t": {
+    "it": "Forte dei Marmi, tour e attività",
+    "de": "Forte dei Marmi, Touren und Aktivitäten",
+    "en": "Forte dei Marmi, tours and activities"
+   },
+   "s": {
+    "it": "Escursioni, barche e biglietti",
+    "de": "Ausflüge, Boote und Tickets",
+    "en": "Excursions, boats and tickets"
+   },
+   "dur": {
+    "it": "1-8 ore",
+    "de": "1-8 Stunden",
+    "en": "1-8 hours"
+   }
+  },
+  {
+   "q": "Cinque Terre",
+   "img": "/img/gyg-cinqueterre.jpg",
+   "cat": "barca",
+   "place": "Cinque Terre",
+   "t": {
+    "it": "Le Cinque Terre",
+    "de": "Die Cinque Terre",
+    "en": "The Cinque Terre"
+   },
+   "s": {
+    "it": "Gite in barca, in treno o in pullman",
+    "de": "Ausflüge mit Boot, Bahn oder Bus",
+    "en": "Trips by boat, train or coach"
+   },
+   "dur": {
+    "it": "1 giorno",
+    "de": "1 Tag",
+    "en": "1 day"
+   }
+  },
+  {
+   "q": "Lucca",
+   "img": "/img/gyg-lucca.jpg",
+   "cat": "cultura",
+   "place": "Lucca",
+   "t": {
+    "it": "Lucca e le sue mura",
+    "de": "Lucca und seine Mauern",
+    "en": "Lucca and its walls"
+   },
+   "s": {
+    "it": "Visite guidate, bici e degustazioni",
+    "de": "Führungen, Radtouren und Verkostungen",
+    "en": "Guided tours, bikes and tastings"
+   },
+   "dur": {
+    "it": "2-8 ore",
+    "de": "2-8 Stunden",
+    "en": "2-8 hours"
+   }
+  },
+  {
+   "q": "Pisa",
+   "img": "/img/gyg-pisa.jpg",
+   "cat": "cultura",
+   "place": "Pisa",
+   "t": {
+    "it": "Pisa e Piazza dei Miracoli",
+    "de": "Pisa und die Piazza dei Miracoli",
+    "en": "Pisa and the Piazza dei Miracoli"
+   },
+   "s": {
+    "it": "Torre pendente, Duomo e tour",
+    "de": "Schiefer Turm, Dom und Touren",
+    "en": "Leaning Tower, cathedral and tours"
+   },
+   "dur": {
+    "it": "2-4 ore",
+    "de": "2-4 Stunden",
+    "en": "2-4 hours"
+   }
+  }
+ ],
+ "places": {
+  "forte-dei-marmi": "Forte dei Marmi",
+  "pietrasanta": "Pietrasanta",
+  "marina-di-pietrasanta": "Pietrasanta",
+  "seravezza": "Forte dei Marmi",
+  "viareggio": "Viareggio"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "_note": "Fonti lette da scripts/aggregate.mjs. type: rss | sitemap | opencity | municipium | jsonld | sagr | openmeteo.",
+ "news": [
+  {
+   "id": "gnews",
+   "name": "Google News",
+   "type": "rss",
+   "gnews": true,
+   "filter": true,
+   "url": "https://news.google.com/rss/search?q=%22Forte%20dei%20Marmi%22%20OR%20%22Pietrasanta%22%20OR%20%22Seravezza%22%20when%3A7d&hl=it&gl=IT&ceid=IT:it"
+  }
+ ],
+ "events": [
+  {
+   "id": "eventiesagre-lu",
+   "name": "Eventi e Sagre",
+   "type": "jsonld",
+   "url": [
+    "https://www.eventiesagre.it/cerca/Eventi/sez/mesi/Toscana/LU/cit/rilib",
+    "https://www.eventiesagre.it/cerca/Mercatini/sez/mesi/Toscana/LU/cit/rilib"
+   ],
+   "follow": "https://www\\.eventiesagre\\.it/Eventi_[A-Za-z+]+/\\d{5,}_[^\"\\s]+\\.html",
+   "lakeOnly": true,
+   "max": 80
+  }
+ ],
+ "weather": [
+  {
+   "id": "forte",
+   "name": "Forte dei Marmi",
+   "lat": 43.9606,
+   "lon": 10.1735
+  },
+  {
+   "id": "viareggio",
+   "name": "Viareggio",
+   "lat": 43.8657,
+   "lon": 10.2513
+  }
+ ]
+}

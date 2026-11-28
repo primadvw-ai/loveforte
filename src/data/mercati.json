@@ -1,0 +1,81 @@
+{
+ "_note": "Elenco curato a mano da fonti ufficiali, verificato il 28 novembre 2026. Fonti: visitforte.com (Comune di Forte dei Marmi), visittuscany.com. Mercati di Pietrasanta, Seravezza e Viareggio da aggiungere.",
+ "updated": "2026-11-28",
+ "page": {
+  "brand": "Loveforte",
+  "email": "info@loveforte.eu",
+  "title": {
+   "it": "Mercati a Forte dei Marmi.",
+   "de": "Märkte in Forte dei Marmi.",
+   "en": "Markets in Forte dei Marmi."
+  },
+  "intro": {
+   "it": "Il mercato del mercoledì e gli altri mercati di Forte dei Marmi giorno per giorno, con la Fiera di Natale in Piazza Dante.",
+   "de": "Der Mittwochsmarkt und die anderen Märkte von Forte dei Marmi Tag für Tag, dazu der Weihnachtsmarkt auf der Piazza Dante.",
+   "en": "The Wednesday market and Forte dei Marmi's other markets day by day, plus the Christmas fair in Piazza Dante."
+  },
+  "weeklyLater": {
+   "it": "I mercati di Pietrasanta, Seravezza e Viareggio arrivano qui a breve, verificati con i Comuni.",
+   "de": "Die Märkte von Pietrasanta, Seravezza und Viareggio folgen in Kürze, geprüft bei den Gemeinden.",
+   "en": "Markets in Pietrasanta, Seravezza and Viareggio are coming here soon, checked with the town councils."
+  }
+ },
+ "christmas": [
+  {
+   "name": "Fiera di Natale",
+   "town": "Forte dei Marmi",
+   "where": "Piazza Dante",
+   "sponda": "forte",
+   "from": "2026-11-28",
+   "to": "2027-01-06",
+   "text": {
+    "it": "Il mercatino di Natale in Piazza Dante, aperto tutti i giorni. In città anche la pista di pattinaggio nella Pineta Tarabella (fino al 15 gennaio) e il Regno di Babbo Natale al Fortino, a ingresso libero.",
+    "de": "Der Weihnachtsmarkt auf der Piazza Dante, täglich geöffnet. Außerdem die Eisbahn in der Pineta Tarabella (bis 15. Januar) und das Reich des Weihnachtsmanns im Fortino, Eintritt frei.",
+    "en": "The Christmas market in Piazza Dante, open every day. Also in town: the ice rink in the Pineta Tarabella (until 15 January) and Santa's Kingdom at the Fortino, free entry."
+   },
+   "url": "https://www.visitforte.com/en/natale-al-forte"
+  }
+ ],
+ "markets": [
+  {
+   "day": 3,
+   "town": "Forte dei Marmi",
+   "where": "Piazza Marconi",
+   "sponda": "forte",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13.30"
+  },
+  {
+   "day": 3,
+   "town": "Forte dei Marmi",
+   "where": "Piazza Donatori di Organi",
+   "sponda": "forte",
+   "type": "alimentare",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13.30"
+  },
+  {
+   "day": 0,
+   "town": "Forte dei Marmi",
+   "where": "Piazza Marconi",
+   "sponda": "forte",
+   "type": "settimanale",
+   "weeks": null,
+   "season": "apr-ott",
+   "hours": "8-13.30"
+  },
+  {
+   "day": 5,
+   "town": "Forte dei Marmi",
+   "where": "Via Mazzini, Vittoria Apuana",
+   "sponda": "forte",
+   "type": "settimanale",
+   "weeks": null,
+   "season": "giu-set",
+   "hours": "8-13.30"
+  }
+ ]
+}

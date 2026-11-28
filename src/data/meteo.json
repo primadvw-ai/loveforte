@@ -1,0 +1,31 @@
+{
+ "updated": "2026-11-28T10:00:00.000Z",
+ "points": [
+  {
+   "id": "forte",
+   "name": "Forte dei Marmi",
+   "lat": 43.9606,
+   "lon": 10.1735,
+   "temp": 11,
+   "code": 2,
+   "wind": 8,
+   "gust": 15,
+   "dir": 45,
+   "dirName": "NE",
+   "time": "2026-11-28T10:00"
+  },
+  {
+   "id": "viareggio",
+   "name": "Viareggio",
+   "lat": 43.8657,
+   "lon": 10.2513,
+   "temp": 11,
+   "code": 2,
+   "wind": 8,
+   "gust": 15,
+   "dir": 45,
+   "dirName": "NE",
+   "time": "2026-11-28T10:00"
+  }
+ ]
+}
