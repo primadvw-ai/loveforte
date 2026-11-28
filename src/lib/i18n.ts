@@ -412,6 +412,11 @@ export const SEO: Record<string, Record<Lang, { t: string; d: string }>> = {
     de: { t: "Forte dei Marmi und die Versilia: Sehenswertes", d: "Forte dei Marmi, Pietrasanta, Marina di Pietrasanta, Seravezza und Viareggio: Sehenswertes in der Versilia, mit aktuellen Veranstaltungen." },
     en: { t: "Forte dei Marmi and Versilia: what to see", d: "Forte dei Marmi, Pietrasanta, Marina di Pietrasanta, Seravezza and Viareggio: what to see in Versilia, with upcoming events." },
   },
+  bike: {
+    it: { t: 'Forte dei Marmi in bici: percorsi, GPX e QR', d: 'Il lungomare verso Viareggio e Marina di Massa, l’anello di Pietrasanta e la salita a Levigliani nelle Apuane: percorsi con tracciato, profilo e traccia GPX.' },
+    de: { t: 'Forte dei Marmi mit dem Rad: Routen, GPX und QR', d: 'Die Promenade nach Viareggio und Marina di Massa, die Pietrasanta-Runde und der Anstieg nach Levigliani: Routen mit Verlauf, Höhenprofil und GPX-Track.' },
+    en: { t: 'Forte dei Marmi by bike: routes, GPX and QR', d: 'The seafront to Viareggio and Marina di Massa, the Pietrasanta loop and the climb to Levigliani in the Apuan Alps: routes with outline, profile and GPX track.' },
+  },
   partner: {
     it: { t: "Diventa partner di Loveforte", d: "Hotel, stabilimenti, locali e operatori di Forte dei Marmi: una scheda in tre lingue con link diretto alla vostra prenotazione, senza commissioni." },
     de: { t: "Partner von Loveforte werden", d: "Hotels, Strandbäder, Lokale und Anbieter in Forte dei Marmi: ein Eintrag in drei Sprachen mit direktem Link zu Ihrer Buchung, ohne Provisionen." },
