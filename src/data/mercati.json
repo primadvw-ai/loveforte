@@ -1,6 +1,6 @@
 {
- "_note": "Elenco curato a mano da fonti ufficiali, verificato il 28 novembre 2026. Fonti: visitforte.com (Comune di Forte dei Marmi), visittuscany.com. Mercati di Pietrasanta, Seravezza e Viareggio da aggiungere.",
- "updated": "2026-11-28",
+ "_note": "Elenco curato a mano da fonti ufficiali, verificato il 28 novembre 2026. Fonti: visitforte.com (Comune di Forte dei Marmi), visittuscany.com. Mercati di Pietrasanta, Seravezza e Viareggio da aggiungere. Mercati di Forte dei Marmi e della Versilia da fonti pubbliche 2026: da verificare con i Comuni.",
+ "updated": "2026-12-05",
  "page": {
   "brand": "Loveforte",
   "email": "info@loveforte.eu",
@@ -10,9 +10,9 @@
    "en": "Markets in Forte dei Marmi."
   },
   "intro": {
-   "it": "Il mercato del mercoledì e gli altri mercati di Forte dei Marmi giorno per giorno, con la Fiera di Natale in Piazza Dante.",
-   "de": "Der Mittwochsmarkt und die anderen Märkte von Forte dei Marmi Tag für Tag, dazu der Weihnachtsmarkt auf der Piazza Dante.",
-   "en": "The Wednesday market and Forte dei Marmi's other markets day by day, plus the Christmas fair in Piazza Dante."
+   "it": "Il mercato del mercoledì e gli altri mercati di Forte dei Marmi e della Versilia giorno per giorno, con la Fiera di Natale in Piazza Dante.",
+   "de": "Der Mittwochsmarkt und die anderen Märkte von Forte dei Marmi und der Versilia Tag für Tag, mit dem Weihnachtsmarkt auf der Piazza Dante.",
+   "en": "The Wednesday market and the other markets of Forte dei Marmi and Versilia day by day, with the Christmas fair in Piazza Dante."
   },
   "weeklyLater": {
    "it": "I mercati di Pietrasanta, Seravezza e Viareggio arrivano qui a breve, verificati con i Comuni.",
@@ -76,6 +76,136 @@
    "weeks": null,
    "season": "giu-set",
    "hours": "8-13.30"
+  },
+  {
+   "day": 4,
+   "town": "Pietrasanta",
+   "where": "Piazza Statuto",
+   "sponda": "versilia",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13"
+  },
+  {
+   "day": 5,
+   "town": "Vallecchia (Pietrasanta)",
+   "where": "",
+   "sponda": "versilia",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 6,
+   "town": "Marina di Pietrasanta",
+   "where": "Piazza Villeparisis",
+   "sponda": "versilia",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13"
+  },
+  {
+   "day": 1,
+   "town": "Seravezza",
+   "where": "Piazza Carducci",
+   "sponda": "apuane",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "9-13"
+  },
+  {
+   "day": 6,
+   "town": "Querceta",
+   "where": "Piazza Matteotti",
+   "sponda": "apuane",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "9-13"
+  },
+  {
+   "day": 1,
+   "town": "Lido di Camaiore",
+   "where": "Viale J.F. Kennedy",
+   "sponda": "viareggio",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13"
+  },
+  {
+   "day": 5,
+   "town": "Camaiore",
+   "where": "Via Oberdan",
+   "sponda": "viareggio",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 2,
+   "town": "Capezzano Pianore",
+   "where": "Piazza degli Alpini",
+   "sponda": "viareggio",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "9-13"
+  },
+  {
+   "day": 4,
+   "town": "Viareggio",
+   "where": "Viale Marconi e Via Fratti",
+   "sponda": "viareggio",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13.30"
+  },
+  {
+   "day": 2,
+   "town": "Viareggio",
+   "where": "Via Filzi, ex Campo d'Aviazione",
+   "sponda": "viareggio",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13.30"
+  },
+  {
+   "day": 6,
+   "town": "Viareggio",
+   "where": "Piazza Paolo VI, quartiere Marco Polo",
+   "sponda": "viareggio",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13.30"
+  },
+  {
+   "day": 5,
+   "town": "Torre del Lago",
+   "where": "Viale Giovanni XXIII",
+   "sponda": "viareggio",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13.30"
+  },
+  {
+   "day": 2,
+   "town": "Massarosa",
+   "where": "Piazza delle piscine comunali",
+   "sponda": "viareggio",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
   }
  ]
 }
