@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-06T07:45:17.098Z",
+ "updated": "2026-12-06T17:14:26.544Z",
  "points": [
   {
    "id": "forte",
    "name": "Forte dei Marmi",
    "lat": 43.9606,
    "lon": 10.1735,
-   "temp": 6.3,
+   "temp": 8.6,
    "code": 0,
-   "wind": 2.9,
-   "gust": 4,
-   "dir": 83,
-   "dirName": "E",
-   "time": "2026-12-06T08:45"
+   "wind": 4.1,
+   "gust": 5.4,
+   "dir": 52,
+   "dirName": "NE",
+   "time": "2026-12-06T18:00"
   },
   {
    "id": "viareggio",
    "name": "Viareggio",
    "lat": 43.8657,
    "lon": 10.2513,
-   "temp": 2.8,
+   "temp": 8.7,
    "code": 0,
-   "wind": 4.5,
-   "gust": 7.6,
-   "dir": 119,
-   "dirName": "SE",
-   "time": "2026-12-06T08:45"
+   "wind": 4.6,
+   "gust": 8.3,
+   "dir": 72,
+   "dirName": "E",
+   "time": "2026-12-06T18:00"
   }
  ]
 }
