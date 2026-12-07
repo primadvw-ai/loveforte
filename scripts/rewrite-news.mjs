@@ -101,7 +101,7 @@ const VERSION = { type: 'object', properties: { title: { type: 'string' }, summa
 const ARTICLE_SCHEMA = { type: 'object', properties: { it: VERSION, de: VERSION, en: VERSION, category: { type: 'string', enum: ['eventi', 'notizie', 'cultura', 'enogastronomia', 'natura'] }, town: { type: ['string', 'null'] } }, required: ['it', 'de', 'en', 'category'] };
 const CHOICE_SCHEMA = { type: 'object', properties: { scelte: { type: 'array', items: { type: 'integer' } } }, required: ['scelte'] };
 
-const EDITOR = `Sei la redazione di Loveforte (loveforte.eu), portale indipendente su Forte dei Marmi e la Versilia (Pietrasanta, Seravezza, Viareggio e le Alpi Apuane), per chi lo visita e per chi ci vive, in italiano, tedesco e inglese.`;
+const EDITOR = `Sei la redazione di Loveforte (loveforte.eu), portale su Forte dei Marmi e la Versilia (Pietrasanta, Seravezza, Viareggio e le Alpi Apuane), per chi lo visita e per chi ci vive, in italiano, tedesco e inglese.`;
 
 async function choose(cands, n) {
   const list = cands.map((c, i) => `${i}. [${c.sourceName}${c.town ? ', ' + c.town : ''}] ${c.title}\n   ${(c.excerpt || '').slice(0, 280)}`).join('\n');
