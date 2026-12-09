@@ -1,7 +1,7 @@
 import type { Lang } from './i18n';
 import bikeData from '../data/bike.json';
 
-export type BikeCat = 'mare' | 'apuane';
+export type BikeCat = 'mare' | 'apuane' | 'puccini';
 export type Diff = 'easy' | 'mid' | 'hard';
 export interface BikeRoute {
   cat: BikeCat; n: number; name: string; slug: string; diff: Diff; km: number; gain: number;
@@ -12,11 +12,12 @@ export interface BikeRoute {
   poly: [number, number][] | null; prof: [number, number][] | null;
 }
 export const routes = bikeData as unknown as BikeRoute[];
-export const CATS: BikeCat[] = ['mare', 'apuane'];
+export const CATS: BikeCat[] = ['mare', 'apuane', 'puccini'];
 
 export const CAT: Record<BikeCat, { label: Record<Lang, string>; claim: Record<Lang, string>; intro: Record<Lang, string>; map: string }> = {
   mare: { label: { it: 'Lungomare', de: 'Uferpromenade', en: 'Seafront' }, claim: { it: 'La Versilia in piano, con il mare accanto', de: 'Die Versilia ganz flach, mit dem Meer daneben', en: 'Versilia on the flat, with the sea alongside' }, intro: { it: 'Il viale a mare verso Viareggio e Marina di Massa e la strada per Pietrasanta: percorsi pianeggianti, per tutti.', de: 'Die Promenade nach Viareggio und Marina di Massa und der Weg nach Pietrasanta: flache Strecken für alle.', en: 'The seafront to Viareggio and Marina di Massa and the road to Pietrasanta: flat routes for everyone.' }, map: '' },
   apuane: { label: { it: 'Alpi Apuane', de: 'Apuanische Alpen', en: 'Apuan Alps' }, claim: { it: 'Le montagne del marmo, a mezz’ora dal mare', de: 'Die Marmorberge, eine halbe Stunde vom Meer', en: 'The marble mountains, half an hour from the sea' }, intro: { it: 'Le valli alle spalle di Seravezza, tra cave e borghi di montagna. Per ciclisti allenati o in e-bike.', de: 'Die Täler hinter Seravezza, zwischen Marmorbrüchen und Bergdörfern. Für Trainierte oder mit E-Bike.', en: 'The valleys behind Seravezza, among quarries and mountain villages. For fit riders or e-bikes.' }, map: '' },
+  puccini: { label: {"it": "Terre di Puccini", "de": "Puccini-Land", "en": "Puccini country"}, claim: {"it": "Il lago di Massaciuccoli e Torre del Lago", "de": "Massaciuccoli-See und Torre del Lago", "en": "Lake Massaciuccoli and Torre del Lago"}, intro: {"it": "A sud di Viareggio, la pineta e il lago dove Giacomo Puccini scrisse le sue opere: strade piane, canneti e il parco di Migliarino San Rossore Massaciuccoli.", "de": "Südlich von Viareggio der Pinienwald und der See, an dem Giacomo Puccini seine Opern schrieb: flache Straßen, Schilf und der Park Migliarino San Rossore Massaciuccoli.", "en": "South of Viareggio, the pinewood and the lake where Giacomo Puccini wrote his operas: flat roads, reed beds and the Migliarino San Rossore Massaciuccoli park."}, map: '' },
 };
 
 export const DIFF: Record<Diff, Record<Lang, string>> = {
@@ -30,6 +31,9 @@ export const NOTES: Record<string, Record<Lang, string>> = {
   massa: { it: 'Sola andata, si torna sulla stessa strada. D’estate il lungomare è molto frequentato.', de: 'Einfache Strecke, zurück auf demselben Weg. Im Sommer ist die Promenade sehr belebt.', en: 'One way, back the same way. In summer the seafront is busy.' },
   pietrasanta: { it: 'Adatto a tutti, con alcuni tratti su strade urbane aperte al traffico.', de: 'Für alle geeignet, mit einigen Abschnitten auf Stadtstraßen mit Verkehr.', en: 'Suitable for everyone, with some stretches on town roads open to traffic.' },
   levigliani: { it: 'Strada di montagna aperta al traffico, anche dei mezzi pesanti delle cave: luci accese e attenzione. Per ciclisti allenati o in e-bike.', de: 'Bergstraße mit Verkehr, auch Lastwagen aus den Marmorbrüchen: Licht an und Vorsicht. Für Trainierte oder mit E-Bike.', en: 'A mountain road open to traffic, including quarry lorries: lights on and take care. For fit riders or e-bikes.' },
+  torre: {"it": "Tutto in piano, adatto a tutti. Sola andata.", "de": "Ganz flach, für alle. Einfache Strecke.", "en": "Entirely flat, for everyone. One way."},
+  massaciuccoli: {"it": "Quasi tutto in piano, ma lungo. Un tratto su strada provinciale.", "de": "Fast ganz flach, aber lang. Ein Abschnitt auf der Provinzstraße.", "en": "Almost entirely flat, but long. One stretch on a provincial road."},
+  camaiore: {"it": "Quasi in piano, adatto a tutti. Sola andata.", "de": "Fast flach, für alle. Einfache Strecke.", "en": "Almost flat, for everyone. One way."},
 };
 
 export const fmtKm = (km: number, lang: Lang) => (lang === 'en' ? String(km) : String(km).replace('.', ','));
