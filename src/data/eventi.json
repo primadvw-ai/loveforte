@@ -1,4 +1,135 @@
 {
- "updated": "2026-12-17T06:01:50.139Z",
- "events": []
+ "updated": "2026-12-17T11:47:44.324Z",
+ "events": [
+  {
+   "id": "natale-al-forte-fiera-di-natale-2026-12-17",
+   "category": "mercato",
+   "title": "Natale al Forte: Fiera di Natale",
+   "start": "2026-12-17",
+   "end": "2027-01-06",
+   "town": "Forte dei Marmi",
+   "place": "Piazza Dante",
+   "sponda": "forte",
+   "url": "https://www.visitforte.com/en/natale-al-forte",
+   "sourceName": "VisitForte",
+   "source": "redazione"
+  },
+  {
+   "id": "natale-al-forte-il-regno-di-babbo-natale-2026-12-17",
+   "category": "famiglie",
+   "title": "Natale al Forte: il Regno di Babbo Natale",
+   "start": "2026-12-17",
+   "end": "2027-01-06",
+   "town": "Forte dei Marmi",
+   "place": "Fortino Leopoldo I, chiuso il 25 e il 31 dicembre",
+   "sponda": "forte",
+   "url": "https://www.visitforte.com/en/natale-al-forte",
+   "sourceName": "VisitForte",
+   "source": "redazione"
+  },
+  {
+   "id": "pista-di-pattinaggio-sul-ghiaccio-2026-12-17",
+   "category": "famiglie",
+   "title": "Pista di pattinaggio sul ghiaccio",
+   "start": "2026-12-17",
+   "end": "2027-01-15",
+   "town": "Forte dei Marmi",
+   "place": "Pineta Tarabella, feriali ore 14.30-19.30 e 21-23",
+   "sponda": "forte",
+   "url": "https://www.visitforte.com/en/natale-al-forte",
+   "sourceName": "VisitForte",
+   "source": "redazione"
+  },
+  {
+   "id": "spettacolo-alto-livello-2026-12-19",
+   "category": "famiglie",
+   "title": "Spettacolo \"Alto Livello\"",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "town": "Forte dei Marmi",
+   "place": "Piazza Garibaldi, ore 15.30",
+   "sponda": "forte",
+   "url": "https://www.visitforte.com/en/natale-al-forte",
+   "sourceName": "VisitForte",
+   "source": "redazione"
+  },
+  {
+   "id": "animazione-itinerante-con-circota-2026-12-20",
+   "category": "famiglie",
+   "title": "Animazione itinerante con Circotà",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "town": "Forte dei Marmi",
+   "place": "Centro, ore 16.30",
+   "sponda": "forte",
+   "url": "https://www.visitforte.com/en/natale-al-forte",
+   "sourceName": "VisitForte",
+   "source": "redazione"
+  },
+  {
+   "id": "lumen-invoco-spettacolo-itinerante-2026-12-27",
+   "category": "cultura",
+   "title": "Lumen Invoco, spettacolo itinerante",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "town": "Forte dei Marmi",
+   "place": "Centro, ore 16.30",
+   "sponda": "forte",
+   "url": "https://www.visitforte.com/en/natale-al-forte",
+   "sourceName": "VisitForte",
+   "source": "redazione"
+  },
+  {
+   "id": "concerto-gospel-con-the-joyful-gospel-ensemble-2026-12-30",
+   "category": "cultura",
+   "title": "Concerto gospel con The Joyful Gospel Ensemble",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "town": "Forte dei Marmi",
+   "place": "Piazza Garibaldi, ore 17.30",
+   "sponda": "forte",
+   "url": "https://www.visitforte.com/en/natale-al-forte",
+   "sourceName": "VisitForte",
+   "source": "redazione"
+  },
+  {
+   "id": "capodanno-in-piazza-2026-12-31",
+   "category": "cultura",
+   "title": "Capodanno in piazza",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "town": "Forte dei Marmi",
+   "place": "Piazza Garibaldi, ore 21.30",
+   "sponda": "forte",
+   "url": "https://www.visitforte.com/en/natale-al-forte",
+   "sourceName": "VisitForte",
+   "source": "redazione"
+  },
+  {
+   "id": "concerto-di-capodanno-2027-01-01",
+   "category": "cultura",
+   "title": "Concerto di Capodanno",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Forte dei Marmi",
+   "place": "Piazza Garibaldi, ore 12",
+   "sponda": "forte",
+   "url": "https://www.visitforte.com/en/natale-al-forte",
+   "sourceName": "VisitForte",
+   "source": "redazione"
+  },
+  {
+   "id": "le-befane-sui-trampoli-2027-01-06",
+   "category": "famiglie",
+   "title": "Le Befane sui trampoli",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "town": "Forte dei Marmi",
+   "place": "Piazza Garibaldi, ore 15.30",
+   "sponda": "forte",
+   "url": "https://www.visitforte.com/en/natale-al-forte",
+   "sourceName": "VisitForte",
+   "source": "redazione"
+  }
+ ]
 }
