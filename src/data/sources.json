@@ -12,6 +12,123 @@
  ],
  "events": [
   {
+   "id": "redazione",
+   "name": "Redazione",
+   "type": "manual",
+   "items": [
+    {
+     "title": "Natale al Forte: Fiera di Natale",
+     "start": "2026-12-17",
+     "end": "2027-01-06",
+     "town": "Forte dei Marmi",
+     "place": "Piazza Dante",
+     "sponda": "forte",
+     "url": "https://www.visitforte.com/en/natale-al-forte",
+     "sourceName": "VisitForte",
+     "category": "mercato"
+    },
+    {
+     "title": "Natale al Forte: il Regno di Babbo Natale",
+     "start": "2026-12-17",
+     "end": "2027-01-06",
+     "town": "Forte dei Marmi",
+     "place": "Fortino Leopoldo I, chiuso il 25 e il 31 dicembre",
+     "sponda": "forte",
+     "url": "https://www.visitforte.com/en/natale-al-forte",
+     "sourceName": "VisitForte",
+     "category": "famiglie"
+    },
+    {
+     "title": "Pista di pattinaggio sul ghiaccio",
+     "start": "2026-12-17",
+     "end": "2027-01-15",
+     "town": "Forte dei Marmi",
+     "place": "Pineta Tarabella, feriali ore 14.30-19.30 e 21-23",
+     "sponda": "forte",
+     "url": "https://www.visitforte.com/en/natale-al-forte",
+     "sourceName": "VisitForte",
+     "category": "famiglie"
+    },
+    {
+     "title": "Spettacolo \"Alto Livello\"",
+     "start": "2026-12-19",
+     "end": "2026-12-19",
+     "town": "Forte dei Marmi",
+     "place": "Piazza Garibaldi, ore 15.30",
+     "sponda": "forte",
+     "url": "https://www.visitforte.com/en/natale-al-forte",
+     "sourceName": "VisitForte",
+     "category": "famiglie"
+    },
+    {
+     "title": "Animazione itinerante con Circotà",
+     "start": "2026-12-20",
+     "end": "2026-12-20",
+     "town": "Forte dei Marmi",
+     "place": "Centro, ore 16.30",
+     "sponda": "forte",
+     "url": "https://www.visitforte.com/en/natale-al-forte",
+     "sourceName": "VisitForte",
+     "category": "famiglie"
+    },
+    {
+     "title": "Lumen Invoco, spettacolo itinerante",
+     "start": "2026-12-27",
+     "end": "2026-12-27",
+     "town": "Forte dei Marmi",
+     "place": "Centro, ore 16.30",
+     "sponda": "forte",
+     "url": "https://www.visitforte.com/en/natale-al-forte",
+     "sourceName": "VisitForte",
+     "category": "cultura"
+    },
+    {
+     "title": "Concerto gospel con The Joyful Gospel Ensemble",
+     "start": "2026-12-30",
+     "end": "2026-12-30",
+     "town": "Forte dei Marmi",
+     "place": "Piazza Garibaldi, ore 17.30",
+     "sponda": "forte",
+     "url": "https://www.visitforte.com/en/natale-al-forte",
+     "sourceName": "VisitForte",
+     "category": "cultura"
+    },
+    {
+     "title": "Capodanno in piazza",
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "town": "Forte dei Marmi",
+     "place": "Piazza Garibaldi, ore 21.30",
+     "sponda": "forte",
+     "url": "https://www.visitforte.com/en/natale-al-forte",
+     "sourceName": "VisitForte",
+     "category": "cultura"
+    },
+    {
+     "title": "Concerto di Capodanno",
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "town": "Forte dei Marmi",
+     "place": "Piazza Garibaldi, ore 12",
+     "sponda": "forte",
+     "url": "https://www.visitforte.com/en/natale-al-forte",
+     "sourceName": "VisitForte",
+     "category": "cultura"
+    },
+    {
+     "title": "Le Befane sui trampoli",
+     "start": "2027-01-06",
+     "end": "2027-01-06",
+     "town": "Forte dei Marmi",
+     "place": "Piazza Garibaldi, ore 15.30",
+     "sponda": "forte",
+     "url": "https://www.visitforte.com/en/natale-al-forte",
+     "sourceName": "VisitForte",
+     "category": "famiglie"
+    }
+   ]
+  },
+  {
    "id": "eventiesagre-lu",
    "name": "Eventi e Sagre",
    "type": "jsonld",
