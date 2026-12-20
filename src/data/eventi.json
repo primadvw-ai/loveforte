@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:52:09.742Z",
+ "updated": "2026-12-20T05:14:00.568Z",
  "events": [
   {
    "id": "natale-al-forte-fiera-di-natale-2026-12-17",
@@ -35,19 +35,6 @@
    "end": "2027-01-15",
    "town": "Forte dei Marmi",
    "place": "Pineta Tarabella, feriali ore 14.30-19.30 e 21-23",
-   "sponda": "forte",
-   "url": "https://www.visitforte.com/en/natale-al-forte",
-   "sourceName": "VisitForte",
-   "source": "redazione"
-  },
-  {
-   "id": "spettacolo-alto-livello-2026-12-19",
-   "category": "famiglie",
-   "title": "Spettacolo \"Alto Livello\"",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "town": "Forte dei Marmi",
-   "place": "Piazza Garibaldi, ore 15.30",
    "sponda": "forte",
    "url": "https://www.visitforte.com/en/natale-al-forte",
    "sourceName": "VisitForte",
