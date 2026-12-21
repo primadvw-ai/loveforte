@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:08:55.190Z",
+ "updated": "2026-12-21T05:50:30.913Z",
  "events": [
   {
    "id": "natale-al-forte-fiera-di-natale-2026-12-17",
@@ -35,19 +35,6 @@
    "end": "2027-01-15",
    "town": "Forte dei Marmi",
    "place": "Pineta Tarabella, feriali ore 14.30-19.30 e 21-23",
-   "sponda": "forte",
-   "url": "https://www.visitforte.com/en/natale-al-forte",
-   "sourceName": "VisitForte",
-   "source": "redazione"
-  },
-  {
-   "id": "animazione-itinerante-con-circota-2026-12-20",
-   "category": "famiglie",
-   "title": "Animazione itinerante con Circotà",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "town": "Forte dei Marmi",
-   "place": "Centro, ore 16.30",
    "sponda": "forte",
    "url": "https://www.visitforte.com/en/natale-al-forte",
    "sourceName": "VisitForte",
