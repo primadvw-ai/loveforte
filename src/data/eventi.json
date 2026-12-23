@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:50:30.145Z",
+ "updated": "2026-12-23T21:22:38.645Z",
  "events": [
   {
    "id": "natale-al-forte-fiera-di-natale-2026-12-17",
@@ -65,6 +65,19 @@
    "url": "https://www.visitforte.com/en/natale-al-forte",
    "sourceName": "VisitForte",
    "source": "redazione"
+  },
+  {
+   "id": "mercato-fortemente-natale-a-forte-dei-marmi-2026-12-27",
+   "category": "mercato",
+   "title": "Mercato FORTEmente Natale a Forte dei Marmi",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "town": "Forte dei Marmi",
+   "place": "",
+   "sponda": "forte",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaFFYbUdnMlo4NWxHZkF5YjR0MC1XTnNJXzNYaGE4bXQ4RGNWbG15WTNOZ3BJbXZSVW5nSnMycTNNa09WOGhGNTF3aEtLRHd3VEktcnJ5UVZMSUxzX01yTUZvRlNDVGwwUU9Genc5eHZtMGtMREphWV9CR3paOHpjb1JaVUE1NFB3d1dTZkJNaU91c3F3UXFRbDZHSHE5cjliaFN4b1ZWcHE3Wmk2d295Y2djQWo2WTg3WFdfU2pRN2dRRXM3STNZd3FURmJFcHpPWFlSMjFwNE5salhvZkszVDhZMjc?oc=5",
+   "source": "notizie",
+   "sourceName": "VersiliaPost"
   },
   {
    "id": "concerto-gospel-con-the-joyful-gospel-ensemble-2026-12-30",
