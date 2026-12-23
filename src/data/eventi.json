@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:11:27.801Z",
+ "updated": "2026-12-23T15:50:30.145Z",
  "events": [
   {
    "id": "natale-al-forte-fiera-di-natale-2026-12-17",
@@ -39,6 +39,19 @@
    "url": "https://www.visitforte.com/en/natale-al-forte",
    "sourceName": "VisitForte",
    "source": "redazione"
+  },
+  {
+   "id": "vigilia-con-la-gente-di-mare-2026-12-24",
+   "category": "altro",
+   "title": "Vigilia con la Gente di mare",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "town": "Pietrasanta",
+   "place": "Marina di Pietrasanta",
+   "sponda": "versilia",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV96RTNCSmY4a1lnNUl3cHZwM296bjd5QTFqQVV1bjN0YXg4YldOcGhlTlFHQzZTbU94TUxqVzZtMENEdDg1YjgzUlpCVE4tbkFma3hSV0lfNGxnUFJRS2Jwa0ZxOHYwMFUyUnhubDhmZ3hjMEZ5R1B6WDlYcnd0OTNMUWdrT1FuNFlyZFRDOXU3ci11VnlWdTRCMlFycV80cEo3VEtybVJZazg?oc=5",
+   "source": "notizie",
+   "sourceName": "Tempo Libero Toscana"
   },
   {
    "id": "lumen-invoco-spettacolo-itinerante-2026-12-27",
