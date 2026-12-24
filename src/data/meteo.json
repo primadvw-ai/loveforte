@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:22:38.645Z",
+ "updated": "2026-12-24T06:18:17.338Z",
  "points": [
   {
    "id": "forte",
@@ -8,24 +8,24 @@
    "lon": 10.1735,
    "temp": 4.8,
    "code": 0,
-   "wind": 4.3,
-   "gust": 7.6,
-   "dir": 66,
-   "dirName": "NE",
-   "time": "2026-12-23T22:15"
+   "wind": 3.7,
+   "gust": 6.1,
+   "dir": 79,
+   "dirName": "E",
+   "time": "2026-12-24T07:15"
   },
   {
    "id": "viareggio",
    "name": "Viareggio",
    "lat": 43.8657,
    "lon": 10.2513,
-   "temp": 6.8,
-   "code": 1,
-   "wind": 4.9,
-   "gust": 11.2,
-   "dir": 107,
-   "dirName": "E",
-   "time": "2026-12-23T22:15"
+   "temp": 4.5,
+   "code": 0,
+   "wind": 4.7,
+   "gust": 9.7,
+   "dir": 122,
+   "dirName": "SE",
+   "time": "2026-12-24T07:15"
   }
  ]
 }
