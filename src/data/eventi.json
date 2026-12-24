@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:48:45.576Z",
+ "updated": "2026-12-24T21:20:30.415Z",
  "events": [
   {
    "id": "natale-al-forte-fiera-di-natale-2026-12-17",
@@ -65,6 +65,19 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV96RTNCSmY4a1lnNUl3cHZwM296bjd5QTFqQVV1bjN0YXg4YldOcGhlTlFHQzZTbU94TUxqVzZtMENEdDg1YjgzUlpCVE4tbkFma3hSV0lfNGxnUFJRS2Jwa0ZxOHYwMFUyUnhubDhmZ3hjMEZ5R1B6WDlYcnd0OTNMUWdrT1FuNFlyZFRDOXU3ci11VnlWdTRCMlFycV80cEo3VEtybVJZazg?oc=5",
    "source": "notizie",
    "sourceName": "Tempo Libero Toscana"
+  },
+  {
+   "id": "mostra-apuane-meccaniche-di-tano-pisano-apertura-di-natale-2026-12-25",
+   "category": "cultura",
+   "title": "Mostra \"Apuane meccaniche\" di Tano Pisano: apertura di Natale",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "town": "Pietrasanta",
+   "place": "",
+   "sponda": "versilia",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR0dvZkJkVkNQWHdxQS1IX2FsTUMyY2xZRktzb2EwT09ILWFHVXVyY3lnbU5Tb09nRDdSWjEwaEppODN4Vm1oaHRPNFhSOUxmd1BDR2xfdVVVal9YekdYckJzUE1WQ3hMc1NONzNkc0pXXzMwT0llZjN3RmZKd1FVd016clJ5U192Zl8yNVRiNGsySTlGUjFTNzRGU05qQUNrWWxTSUhGM0lYOEhkbHRQeGp2LUVidkpjWEh4SktyanFYN3NkQnpzbU1QRFVsdw?oc=5",
+   "source": "notizie",
+   "sourceName": "VersiliaPost"
   },
   {
    "id": "fiera-di-santo-stefano-a-vallecchia-2026-12-26",
@@ -143,6 +156,19 @@
    "url": "https://www.visitforte.com/en/natale-al-forte",
    "sourceName": "VisitForte",
    "source": "redazione"
+  },
+  {
+   "id": "mostra-apuane-meccaniche-di-tano-pisano-apertura-di-capodanno-2027-01-01",
+   "category": "cultura",
+   "title": "Mostra \"Apuane meccaniche\" di Tano Pisano: apertura di Capodanno",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Pietrasanta",
+   "place": "",
+   "sponda": "versilia",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR0dvZkJkVkNQWHdxQS1IX2FsTUMyY2xZRktzb2EwT09ILWFHVXVyY3lnbU5Tb09nRDdSWjEwaEppODN4Vm1oaHRPNFhSOUxmd1BDR2xfdVVVal9YekdYckJzUE1WQ3hMc1NONzNkc0pXXzMwT0llZjN3RmZKd1FVd016clJ5U192Zl8yNVRiNGsySTlGUjFTNzRGU05qQUNrWWxTSUhGM0lYOEhkbHRQeGp2LUVidkpjWEh4SktyanFYN3NkQnpzbU1QRFVsdw?oc=5",
+   "source": "notizie",
+   "sourceName": "VersiliaPost"
   },
   {
    "id": "le-befane-sui-trampoli-2027-01-06",
