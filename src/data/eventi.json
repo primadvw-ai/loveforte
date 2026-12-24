@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:18:17.338Z",
+ "updated": "2026-12-24T15:48:45.576Z",
  "events": [
   {
    "id": "natale-al-forte-fiera-di-natale-2026-12-17",
@@ -41,6 +41,19 @@
    "source": "redazione"
   },
   {
+   "id": "camel-ponce-della-vigilia-a-pietrasanta-2026-12-24",
+   "category": "altro",
+   "title": "Camel Ponce della Vigilia a Pietrasanta",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "town": "Pietrasanta",
+   "place": "Pietrasanta",
+   "sponda": "versilia",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQXRyLXJDUnN0WTRKOGJyM2FNTlB3SDFNUGF6cGxxM1hRNW12cHA2NUhrRmJUOUthdGhEYzJpT0RCcmo3aEd1MEJLWERqUjVFUjNCTm9kQ0NRRlV3UlRaUE5GV1dYcF9XZnBMZVlxWnV2Z0gxMWM2M2t1ZThockw1QWR6Y09uWk5RazZha2ktNVFZNjl4YzlCVFd4eWFDVVNtZjVsUnZsYy1vYmd2b01IaktwZF95S1o1MkVrYlExc01ET0V2WDY2dmtB?oc=5",
+   "source": "notizie",
+   "sourceName": "Il Tirreno"
+  },
+  {
    "id": "vigilia-con-la-gente-di-mare-2026-12-24",
    "category": "altro",
    "title": "Vigilia con la Gente di mare",
@@ -52,6 +65,19 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV96RTNCSmY4a1lnNUl3cHZwM296bjd5QTFqQVV1bjN0YXg4YldOcGhlTlFHQzZTbU94TUxqVzZtMENEdDg1YjgzUlpCVE4tbkFma3hSV0lfNGxnUFJRS2Jwa0ZxOHYwMFUyUnhubDhmZ3hjMEZ5R1B6WDlYcnd0OTNMUWdrT1FuNFlyZFRDOXU3ci11VnlWdTRCMlFycV80cEo3VEtybVJZazg?oc=5",
    "source": "notizie",
    "sourceName": "Tempo Libero Toscana"
+  },
+  {
+   "id": "fiera-di-santo-stefano-a-vallecchia-2026-12-26",
+   "category": "mercato",
+   "title": "Fiera di Santo Stefano a Vallecchia",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "town": "Pietrasanta",
+   "place": "Vallecchia",
+   "sponda": "versilia",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPallCUFhWLUZya3NyVzJhU1AwaDZvSWVTSno0WUVXQjdkem1fNzVpbmhjbEtzV1FMUl9MdzNJRDJ2WnJIeTI0aTA0VTBBLWRjaG50ZG1SY2dZRmd6WTNFSTVBVDNPdEIzZkhpR2FKVlRJRnk5MUdHRmdRUFlTWEJtSm5rVHM4RkdYTFRqZDhMWldyZUJpVjJtRkNadGZSSnZIZGxyYm9qWjV0dWU2Wlh5Ug?oc=5",
+   "source": "notizie",
+   "sourceName": "Comune di Pietrasanta"
   },
   {
    "id": "lumen-invoco-spettacolo-itinerante-2026-12-27",
