@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:20:30.415Z",
+ "updated": "2026-12-25T06:19:50.143Z",
  "events": [
   {
    "id": "natale-al-forte-fiera-di-natale-2026-12-17",
@@ -39,32 +39,6 @@
    "url": "https://www.visitforte.com/en/natale-al-forte",
    "sourceName": "VisitForte",
    "source": "redazione"
-  },
-  {
-   "id": "camel-ponce-della-vigilia-a-pietrasanta-2026-12-24",
-   "category": "altro",
-   "title": "Camel Ponce della Vigilia a Pietrasanta",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "town": "Pietrasanta",
-   "place": "Pietrasanta",
-   "sponda": "versilia",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQXRyLXJDUnN0WTRKOGJyM2FNTlB3SDFNUGF6cGxxM1hRNW12cHA2NUhrRmJUOUthdGhEYzJpT0RCcmo3aEd1MEJLWERqUjVFUjNCTm9kQ0NRRlV3UlRaUE5GV1dYcF9XZnBMZVlxWnV2Z0gxMWM2M2t1ZThockw1QWR6Y09uWk5RazZha2ktNVFZNjl4YzlCVFd4eWFDVVNtZjVsUnZsYy1vYmd2b01IaktwZF95S1o1MkVrYlExc01ET0V2WDY2dmtB?oc=5",
-   "source": "notizie",
-   "sourceName": "Il Tirreno"
-  },
-  {
-   "id": "vigilia-con-la-gente-di-mare-2026-12-24",
-   "category": "altro",
-   "title": "Vigilia con la Gente di mare",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "town": "Pietrasanta",
-   "place": "Marina di Pietrasanta",
-   "sponda": "versilia",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV96RTNCSmY4a1lnNUl3cHZwM296bjd5QTFqQVV1bjN0YXg4YldOcGhlTlFHQzZTbU94TUxqVzZtMENEdDg1YjgzUlpCVE4tbkFma3hSV0lfNGxnUFJRS2Jwa0ZxOHYwMFUyUnhubDhmZ3hjMEZ5R1B6WDlYcnd0OTNMUWdrT1FuNFlyZFRDOXU3ci11VnlWdTRCMlFycV80cEo3VEtybVJZazg?oc=5",
-   "source": "notizie",
-   "sourceName": "Tempo Libero Toscana"
   },
   {
    "id": "mostra-apuane-meccaniche-di-tano-pisano-apertura-di-natale-2026-12-25",
