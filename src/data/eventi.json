@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:22:05.637Z",
+ "updated": "2026-12-26T06:07:06.937Z",
  "events": [
   {
    "id": "natale-al-forte-fiera-di-natale-2026-12-17",
@@ -39,19 +39,6 @@
    "url": "https://www.visitforte.com/en/natale-al-forte",
    "sourceName": "VisitForte",
    "source": "redazione"
-  },
-  {
-   "id": "mostra-apuane-meccaniche-di-tano-pisano-apertura-di-natale-2026-12-25",
-   "category": "cultura",
-   "title": "Mostra \"Apuane meccaniche\" di Tano Pisano: apertura di Natale",
-   "start": "2026-12-25",
-   "end": "2026-12-25",
-   "town": "Pietrasanta",
-   "place": "",
-   "sponda": "versilia",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR0dvZkJkVkNQWHdxQS1IX2FsTUMyY2xZRktzb2EwT09ILWFHVXVyY3lnbU5Tb09nRDdSWjEwaEppODN4Vm1oaHRPNFhSOUxmd1BDR2xfdVVVal9YekdYckJzUE1WQ3hMc1NONzNkc0pXXzMwT0llZjN3RmZKd1FVd016clJ5U192Zl8yNVRiNGsySTlGUjFTNzRGU05qQUNrWWxTSUhGM0lYOEhkbHRQeGp2LUVidkpjWEh4SktyanFYN3NkQnpzbU1QRFVsdw?oc=5",
-   "source": "notizie",
-   "sourceName": "VersiliaPost"
   },
   {
    "id": "fiera-di-santo-stefano-a-vallecchia-2026-12-26",
