@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:10:49.479Z",
+ "updated": "2026-12-27T05:56:14.825Z",
  "events": [
   {
    "id": "natale-al-forte-fiera-di-natale-2026-12-17",
@@ -39,19 +39,6 @@
    "url": "https://www.visitforte.com/en/natale-al-forte",
    "sourceName": "VisitForte",
    "source": "redazione"
-  },
-  {
-   "id": "fiera-di-santo-stefano-a-vallecchia-2026-12-26",
-   "category": "mercato",
-   "title": "Fiera di Santo Stefano a Vallecchia",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "town": "Pietrasanta",
-   "place": "Vallecchia",
-   "sponda": "versilia",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPallCUFhWLUZya3NyVzJhU1AwaDZvSWVTSno0WUVXQjdkem1fNzVpbmhjbEtzV1FMUl9MdzNJRDJ2WnJIeTI0aTA0VTBBLWRjaG50ZG1SY2dZRmd6WTNFSTVBVDNPdEIzZkhpR2FKVlRJRnk5MUdHRmdRUFlTWEJtSm5rVHM4RkdYTFRqZDhMWldyZUJpVjJtRkNadGZSSnZIZGxyYm9qWjV0dWU2Wlh5Ug?oc=5",
-   "source": "notizie",
-   "sourceName": "Comune di Pietrasanta"
   },
   {
    "id": "lumen-invoco-spettacolo-itinerante-2026-12-27",
