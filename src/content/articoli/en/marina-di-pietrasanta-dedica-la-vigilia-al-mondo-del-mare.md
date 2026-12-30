@@ -8,6 +8,7 @@ image: "/img/loc-pietrasanta.jpg"
 source: "Tempo Libero Toscana"
 sourceUrl: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV96RTNCSmY4a1lnNUl3cHZwM296bjd5QTFqQVV1bjN0YXg4YldOcGhlTlFHQzZTbU94TUxqVzZtMENEdDg1YjgzUlpCVE4tbkFma3hSV0lfNGxnUFJRS2Jwa0ZxOHYwMFUyUnhubDhmZ3hjMEZ5R1B6WDlYcnd0OTNMUWdrT1FuNFlyZFRDOXU3ci11VnlWdTRCMlFycV80cEo3VEtybVJZazg?oc=5"
 news: true
+draft: true
 ---
 In Marina di Pietrasanta, Christmas Eve looks towards the sea. The announced event puts the spotlight on the gente di mare, an Italian expression for people whose life and work are bound up with the sea.
 

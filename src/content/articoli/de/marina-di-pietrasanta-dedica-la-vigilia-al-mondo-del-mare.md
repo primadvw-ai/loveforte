@@ -8,6 +8,7 @@ image: "/img/loc-pietrasanta.jpg"
 source: "Tempo Libero Toscana"
 sourceUrl: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV96RTNCSmY4a1lnNUl3cHZwM296bjd5QTFqQVV1bjN0YXg4YldOcGhlTlFHQzZTbU94TUxqVzZtMENEdDg1YjgzUlpCVE4tbkFma3hSV0lfNGxnUFJRS2Jwa0ZxOHYwMFUyUnhubDhmZ3hjMEZ5R1B6WDlYcnd0OTNMUWdrT1FuNFlyZFRDOXU3ci11VnlWdTRCMlFycV80cEo3VEtybVJZazg?oc=5"
 news: true
+draft: true
 ---
 In Marina di Pietrasanta richtet sich an Heiligabend der Blick aufs Meer. Die angekündigte Veranstaltung stellt die sogenannte Gente di mare in den Mittelpunkt, also Menschen, deren Leben und Arbeit mit dem Meer verbunden sind.
 
