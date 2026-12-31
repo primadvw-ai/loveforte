@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:14:25.290Z",
+ "updated": "2026-12-31T06:40:59.655Z",
  "events": [
   {
    "id": "natale-al-forte-fiera-di-natale-2026-12-17",
@@ -35,19 +35,6 @@
    "end": "2027-01-15",
    "town": "Forte dei Marmi",
    "place": "Pineta Tarabella, feriali ore 14.30-19.30 e 21-23",
-   "sponda": "forte",
-   "url": "https://www.visitforte.com/en/natale-al-forte",
-   "sourceName": "VisitForte",
-   "source": "redazione"
-  },
-  {
-   "id": "concerto-gospel-con-the-joyful-gospel-ensemble-2026-12-30",
-   "category": "cultura",
-   "title": "Concerto gospel con The Joyful Gospel Ensemble",
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "town": "Forte dei Marmi",
-   "place": "Piazza Garibaldi, ore 17.30",
    "sponda": "forte",
    "url": "https://www.visitforte.com/en/natale-al-forte",
    "sourceName": "VisitForte",
@@ -104,6 +91,32 @@
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR0dvZkJkVkNQWHdxQS1IX2FsTUMyY2xZRktzb2EwT09ILWFHVXVyY3lnbU5Tb09nRDdSWjEwaEppODN4Vm1oaHRPNFhSOUxmd1BDR2xfdVVVal9YekdYckJzUE1WQ3hMc1NONzNkc0pXXzMwT0llZjN3RmZKd1FVd016clJ5U192Zl8yNVRiNGsySTlGUjFTNzRGU05qQUNrWWxTSUhGM0lYOEhkbHRQeGp2LUVidkpjWEh4SktyanFYN3NkQnpzbU1QRFVsdw?oc=5",
    "source": "notizie",
    "sourceName": "VersiliaPost"
+  },
+  {
+   "id": "musei-e-mostre-aperti-a-pietrasanta-2027-01-01",
+   "category": "altro",
+   "title": "Musei e mostre aperti a Pietrasanta",
+   "start": "2027-01-01",
+   "end": "2027-01-06",
+   "town": "Pietrasanta",
+   "place": "",
+   "sponda": "versilia",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWFdZVEhyaGdzSWg0YlFuWkNubzlsQ1M2b180UGdHbVZuUTJfTkJ2b3pVX09rM1JwdkRKcnFfRnlmUy1MSVFvSUZ5UW5WRjhnNloyWFk1QW1LZlhzaXhxVzZvelA4NTN5TGVETS1kZnh3eU9zbFdJemZBdWhQOWt1NW9jY2JqTVh0TXN3bW1jd3BTai1vaGdFZ2lHNk0?oc=5",
+   "source": "notizie",
+   "sourceName": "inITALY"
+  },
+  {
+   "id": "tuffo-di-capodanno-a-viareggio-2027-01-01",
+   "category": "cultura",
+   "title": "Tuffo di Capodanno a Viareggio",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Viareggio",
+   "place": "",
+   "sponda": "viareggio",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0xEdWlvcTlnemx5ZHNaT09reVpBYkxUN2U5bERKV2VUX2pwUVlHdTh1b2tuY1JQU3NWVnJCSlI1Wm5SUU1fYWpobUVEbTVxcHNXSndxYlBrSlpXemxXUTNIckp4cHNraEZ1WFltVlc4T3ZPRnBaakI1bFVzY3Nad011TjZjRFZFRWI2ejN3akxnOWVrSnJUUGEyNGcxTkdCNklpbDhOVXZEM0tubnBRX2ktR19xSWpzbXFrMEJoUUZFVnJ6c1c1Y2dBdnFaTnpPVjlZMWxCSkZyNHdX?oc=5",
+   "source": "notizie",
+   "sourceName": "La Nazione"
   },
   {
    "id": "le-befane-sui-trampoli-2027-01-06",

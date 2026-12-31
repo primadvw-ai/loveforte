@@ -1637,6 +1637,18 @@
    "title": "Turismo, Forte dei Marmi chiude l’anno col segno “più” e pensa al 2027: ecco tutti gli eventi già in programma",
    "day": "2026-12-30",
    "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0xEdWlvcTlnemx5ZHNaT09reVpBYkxUN2U5bERKV2VUX2pwUVlHdTh1b2tuY1JQU3NWVnJCSlI1Wm5SUU1fYWpobUVEbTVxcHNXSndxYlBrSlpXemxXUTNIckp4cHNraEZ1WFltVlc4T3ZPRnBaakI1bFVzY3Nad011TjZjRFZFRWI2ejN3akxnOWVrSnJUUGEyNGcxTkdCNklpbDhOVXZEM0tubnBRX2ktR19xSWpzbXFrMEJoUUZFVnJ6c1c1Y2dBdnFaTnpPVjlZMWxCSkZyNHdX?oc=5",
+   "title": "Tornano i tuffi di Capodanno a Viareggio e Forte dei Marmi. Il freddo non ferma la tradizione",
+   "day": "2026-12-31",
+   "slug": "capodanno-in-acqua-versilia-pronta-a-sfidare-il-freddo"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWFdZVEhyaGdzSWg0YlFuWkNubzlsQ1M2b180UGdHbVZuUTJfTkJ2b3pVX09rM1JwdkRKcnFfRnlmUy1MSVFvSUZ5UW5WRjhnNloyWFk1QW1LZlhzaXhxVzZvelA4NTN5TGVETS1kZnh3eU9zbFdJemZBdWhQOWt1NW9jY2JqTVh0TXN3bW1jd3BTai1vaGdFZ2lHNk0?oc=5",
+   "title": "Pietrasanta apre musei e mostre dal 1° al 6 gennaio 2027",
+   "day": "2026-12-31",
+   "slug": "inizio-2027-tra-arte-e-musei-a-pietrasanta"
   }
  ],
  "events": [
@@ -1661,6 +1673,39 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlJLcnBtSVg0cTdwenhWNmUyYnhubHY2Sm9Nak5yWF9wTnZDTmxqVzkzd0E5TjdWUlc2bUVla1pnemk4eXBNdWU3cDdTd2hGOEJBQ2xCRmdObHpQOWtweGpBNG9ZLXc3UFRIdUtGWE8yY0lFNXljWkdhRkZrSDhpX2dfd0Q3aDdKTnhGQTJvYVEtck8yUzQ1R0tENTV5bE9id2czSGN3R2lvc2JJbG1Mbw?oc=5",
    "source": "notizie",
    "sourceName": "Winemag.it"
+  },
+  {
+   "title": "Musei e mostre aperti a Pietrasanta",
+   "start": "2027-01-01",
+   "end": "2027-01-06",
+   "town": "Pietrasanta",
+   "place": "",
+   "sponda": "versilia",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWFdZVEhyaGdzSWg0YlFuWkNubzlsQ1M2b180UGdHbVZuUTJfTkJ2b3pVX09rM1JwdkRKcnFfRnlmUy1MSVFvSUZ5UW5WRjhnNloyWFk1QW1LZlhzaXhxVzZvelA4NTN5TGVETS1kZnh3eU9zbFdJemZBdWhQOWt1NW9jY2JqTVh0TXN3bW1jd3BTai1vaGdFZ2lHNk0?oc=5",
+   "source": "notizie",
+   "sourceName": "inITALY"
+  },
+  {
+   "title": "Tuffo di Capodanno a Viareggio",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Viareggio",
+   "place": "",
+   "sponda": "viareggio",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0xEdWlvcTlnemx5ZHNaT09reVpBYkxUN2U5bERKV2VUX2pwUVlHdTh1b2tuY1JQU3NWVnJCSlI1Wm5SUU1fYWpobUVEbTVxcHNXSndxYlBrSlpXemxXUTNIckp4cHNraEZ1WFltVlc4T3ZPRnBaakI1bFVzY3Nad011TjZjRFZFRWI2ejN3akxnOWVrSnJUUGEyNGcxTkdCNklpbDhOVXZEM0tubnBRX2ktR19xSWpzbXFrMEJoUUZFVnJ6c1c1Y2dBdnFaTnpPVjlZMWxCSkZyNHdX?oc=5",
+   "source": "notizie",
+   "sourceName": "La Nazione"
+  },
+  {
+   "title": "Tuffo di Capodanno a Forte dei Marmi",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Forte dei Marmi",
+   "place": "",
+   "sponda": "viareggio",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0xEdWlvcTlnemx5ZHNaT09reVpBYkxUN2U5bERKV2VUX2pwUVlHdTh1b2tuY1JQU3NWVnJCSlI1Wm5SUU1fYWpobUVEbTVxcHNXSndxYlBrSlpXemxXUTNIckp4cHNraEZ1WFltVlc4T3ZPRnBaakI1bFVzY3Nad011TjZjRFZFRWI2ejN3akxnOWVrSnJUUGEyNGcxTkdCNklpbDhOVXZEM0tubnBRX2ktR19xSWpzbXFrMEJoUUZFVnJ6c1c1Y2dBdnFaTnpPVjlZMWxCSkZyNHdX?oc=5",
+   "source": "notizie",
+   "sourceName": "La Nazione"
   }
  ],
  "evSeen": [
@@ -1872,6 +1917,8 @@
   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZGJfZlc3YVVYS2JZUUlfSHJDNGtSa2U1cVdZQjFlNmpqTk5ya2FHTEFnS1FpRkNtWUx2N0xVcG5tZGgtMzJSaHFPTmJnSXUwQkFWTUpWMWZCX1RTNDVFME91UWlGUjRnb2h1V1l6dmlaOUhnUTFRa3JSZ08tQTRmajN2Uk9RMVY1LUpraGpkeXE4Y1VEbDQ4b2lxSnVCVkVOczVmbHViUllkc0VKRlUtZEVpeVNPX2tpVS1rMWEwNVl6bm5jMFhXUWVxcFh4ZzBUZU95OGRHY2tfaFdm0gHiAUFVX3lxTE5HX0VNVWduVlpqYURQeUVUREZreU5oMGdhRTY5b0ota3J3SFZ3cUdzdWUxczRkRnVRVXoyTUpvb0F5UXNYM2tGZDhTbHA0VGRvTWxaV2pZRWZaNmVIdXpvdGtYSkN0MGlLZTJlb3JYQ2R2YklaREp4V3RhdFp6QVczakFUX3JOZjJub3ZzdURoTnUzNkhqT3o4M2Riejh1c1V0VkF5Y3lUbHE2U3B3YUp0dzhPRXpDT1IwWkI4Uy1hZC03M3BINGdOY2twQjh2RzlHTnN0LWVrSC00R2hGOEpSYVE?oc=5",
   "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbGdKNFlmUjg0Zm1kLU9qSWJma0xXdGN1WGJpMllHMUlnUW44QmxfQmNEMnJnSzhFel9vVXEtVlQ4SUNxWHFJemIwZS15ZXZGVm1Vb0xfM1NMRUtCTHg3RlZQMFBQOTVhdlpqQmEyeWpMdUVFR2JXR1hQclhwR2l2YnlNdVlBWnNwMGJ4TFZPckNaM1JSb0h0WWlJNmJBNWtwNjVtTWI0M2ZSaVZVZ0d2V2Rtc2x4Y2ZBTVNPczlHNzBIeElFcE1JVWRWRkRtX2RSeHZDMlFiOXYzQWpVTU1LbGQ5eThfMjBEU3JHd3Y0MHlLb2N3NHhRdEl3?oc=5",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNV9QeGNYbXhZd040WG1rX3F6a3pPekt1X1N1d3pfakt2ek9QN3FjZUt6X0JyQndNWEp5c1ltSERva1FWczdZZmZQZ1ptaXJuQzJmNnJVdllUZ3dxMHdReW50UVZRcFNzal9Fb1ZXY2JhZDdoNXFmOElzQTJ6NnpGQTVQdEk3dWsyN0RhN2Fva2FiZTA?oc=5",
-  "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVGYtU051T1FxVldzZzlZZ0l2YkR6ZHhMci15cllRLWs3WVlnZDA0ZTFYbDJTSF9vR3VOeWQtS2dCQkJfMXhJS0xkbDJmdTlLbm9sdDVCdU5KdXl3WkxxTkNRb2FOQnNxWlNySHdqZW1oNWtLQkZ6RFBjTloxakJtc1k5d21wTV9MVjZfY3dGWDlfXzFSbEplUlNwRVU5X2tmT3hFNFhQeXVKQVZrSmR0UXdvYXFnWTB2eFZOY1VRZEY4bThGVU5STHZaNnExUFRoNGxUMWN2S3lJcE1Fd2tpZlhlTmZoU09fSldOeGlJd0VaUQ?oc=5"
+  "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVGYtU051T1FxVldzZzlZZ0l2YkR6ZHhMci15cllRLWs3WVlnZDA0ZTFYbDJTSF9vR3VOeWQtS2dCQkJfMXhJS0xkbDJmdTlLbm9sdDVCdU5KdXl3WkxxTkNRb2FOQnNxWlNySHdqZW1oNWtLQkZ6RFBjTloxakJtc1k5d21wTV9MVjZfY3dGWDlfXzFSbEplUlNwRVU5X2tmT3hFNFhQeXVKQVZrSmR0UXdvYXFnWTB2eFZOY1VRZEY4bThGVU5STHZaNnExUFRoNGxUMWN2S3lJcE1Fd2tpZlhlTmZoU09fSldOeGlJd0VaUQ?oc=5",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWFdZVEhyaGdzSWg0YlFuWkNubzlsQ1M2b180UGdHbVZuUTJfTkJ2b3pVX09rM1JwdkRKcnFfRnlmUy1MSVFvSUZ5UW5WRjhnNloyWFk1QW1LZlhzaXhxVzZvelA4NTN5TGVETS1kZnh3eU9zbFdJemZBdWhQOWt1NW9jY2JqTVh0TXN3bW1jd3BTai1vaGdFZ2lHNk0?oc=5",
+  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0xEdWlvcTlnemx5ZHNaT09reVpBYkxUN2U5bERKV2VUX2pwUVlHdTh1b2tuY1JQU3NWVnJCSlI1Wm5SUU1fYWpobUVEbTVxcHNXSndxYlBrSlpXemxXUTNIckp4cHNraEZ1WFltVlc4T3ZPRnBaakI1bFVzY3Nad011TjZjRFZFRWI2ejN3akxnOWVrSnJUUGEyNGcxTkdCNklpbDhOVXZEM0tubnBRX2ktR19xSWpzbXFrMEJoUUZFVnJ6c1c1Y2dBdnFaTnpPVjlZMWxCSkZyNHdX?oc=5"
  ]
 }
