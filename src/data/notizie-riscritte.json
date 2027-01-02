@@ -1821,20 +1821,28 @@
    "day": "2027-01-01",
    "skipped": true,
    "reason": "scarna"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPanNTRGk1NnQtYk05MGNWb08yZDZoZGVmOWlOdGZkWUNfSVg4d3h1eVRZRjhpSHZpS1JCN3JKN0lmOVQ0TEhoM1VpT1VzRzFuLU1HaTc5c1FoOWpEZXFDWVFnWnl2bTFGZFNUeDVFN0EzV0VHcXRzTHNnZ2h1TGhsczY3aU95ck5UTDlFUA?oc=5",
+   "title": "Eccellenza. La Lampo Meridien inaugura il nuovo anno a Forte dei Marmi",
+   "day": "2027-01-02",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWEl1VXFVOGk0eWI4c0YtVXo4UFRreUVwY05YaTRwaHU3bFB5S2pSWnFDbVNvNVpLRVFwWHd5MzJEUjRkWDNQMW4xcWxxQm1JMzFSbVJNOXlJemstZHVNYl96LTdVaXpEbXBkVGpPVXpITEV0TTQ0N1Fqb1d5M0o2TnVCTnB4WmZseTk4WVpEY2hsc1ozaWphSDdSdE12U2M3eUExMTllOHpHSUFCWThj?oc=5",
+   "title": "Centro storico di Pietrasanta in festa per l’Epifania",
+   "day": "2027-01-02",
+   "slug": "epifania-a-pietrasanta-la-festa-e-nel-cuore-della-citta"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYkhTQVB4R00xeURyc3dON3hiMGw2T0N4amtzSkw4SUdxQlVkRkgteWdSWEo0TEhlOWZ4enVkTzFQQnNkbmR6VkszUUZMZGF6YnFPdjBzcDUxWTV4ZTFWX0ZLejgyZ2FmRTkySERyVXlhRHcyWXg3Q2trOE5vNzNnWHQ5UG14cVYxQ3NNM3c4STBkUXVNU0FfSFVHTWtwdkIyb2t5ZEVOdFNvc2laSHdEQlF1c0c1ZGVlTjhUSndhUDlSdHYyNVRpN0NkRExKSmFvSUJsNlEzckhxOWFYT0sw?oc=5",
+   "title": "Pietrasanta, confermato il servizio di trasporto sociale ‘Bus Città’ fino al 31 maggio",
+   "day": "2027-01-02",
+   "slug": "bus-citta-a-pietrasanta-il-trasporto-sociale-continua-fino-a-fine-magg"
   }
  ],
  "events": [
-  {
-   "title": "Mostra \"Apuane meccaniche\" di Tano Pisano: apertura di Capodanno",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "town": "Pietrasanta",
-   "place": "",
-   "sponda": "versilia",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR0dvZkJkVkNQWHdxQS1IX2FsTUMyY2xZRktzb2EwT09ILWFHVXVyY3lnbU5Tb09nRDdSWjEwaEppODN4Vm1oaHRPNFhSOUxmd1BDR2xfdVVVal9YekdYckJzUE1WQ3hMc1NONzNkc0pXXzMwT0llZjN3RmZKd1FVd016clJ5U192Zl8yNVRiNGsySTlGUjFTNzRGU05qQUNrWWxTSUhGM0lYOEhkbHRQeGp2LUVidkpjWEh4SktyanFYN3NkQnpzbU1QRFVsdw?oc=5",
-   "source": "notizie",
-   "sourceName": "VersiliaPost"
-  },
   {
    "title": "Musei e mostre aperti a Pietrasanta",
    "start": "2027-01-01",
@@ -1847,26 +1855,15 @@
    "sourceName": "inITALY"
   },
   {
-   "title": "Tuffo di Capodanno a Viareggio",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "town": "Viareggio",
-   "place": "",
-   "sponda": "viareggio",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0xEdWlvcTlnemx5ZHNaT09reVpBYkxUN2U5bERKV2VUX2pwUVlHdTh1b2tuY1JQU3NWVnJCSlI1Wm5SUU1fYWpobUVEbTVxcHNXSndxYlBrSlpXemxXUTNIckp4cHNraEZ1WFltVlc4T3ZPRnBaakI1bFVzY3Nad011TjZjRFZFRWI2ejN3akxnOWVrSnJUUGEyNGcxTkdCNklpbDhOVXZEM0tubnBRX2ktR19xSWpzbXFrMEJoUUZFVnJ6c1c1Y2dBdnFaTnpPVjlZMWxCSkZyNHdX?oc=5",
+   "title": "Festa dell'Epifania nel centro storico",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "town": "Pietrasanta",
+   "place": "Centro storico",
+   "sponda": "versilia",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWEl1VXFVOGk0eWI4c0YtVXo4UFRreUVwY05YaTRwaHU3bFB5S2pSWnFDbVNvNVpLRVFwWHd5MzJEUjRkWDNQMW4xcWxxQm1JMzFSbVJNOXlJemstZHVNYl96LTdVaXpEbXBkVGpPVXpITEV0TTQ0N1Fqb1d5M0o2TnVCTnB4WmZseTk4WVpEY2hsc1ozaWphSDdSdE12U2M3eUExMTllOHpHSUFCWThj?oc=5",
    "source": "notizie",
-   "sourceName": "La Nazione"
-  },
-  {
-   "title": "Tuffo di Capodanno a Forte dei Marmi",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "town": "Forte dei Marmi",
-   "place": "",
-   "sponda": "viareggio",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0xEdWlvcTlnemx5ZHNaT09reVpBYkxUN2U5bERKV2VUX2pwUVlHdTh1b2tuY1JQU3NWVnJCSlI1Wm5SUU1fYWpobUVEbTVxcHNXSndxYlBrSlpXemxXUTNIckp4cHNraEZ1WFltVlc4T3ZPRnBaakI1bFVzY3Nad011TjZjRFZFRWI2ejN3akxnOWVrSnJUUGEyNGcxTkdCNklpbDhOVXZEM0tubnBRX2ktR19xSWpzbXFrMEJoUUZFVnJ6c1c1Y2dBdnFaTnpPVjlZMWxCSkZyNHdX?oc=5",
-   "source": "notizie",
-   "sourceName": "La Nazione"
+   "sourceName": "LuccainDiretta"
   }
  ],
  "evSeen": [
@@ -2091,6 +2088,11 @@
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZzJMSV91NlFlTDktd2NlVWZtYjdDVzl4WnoxZV90Qi01b2kzWjhScHFRRGdvQXdfcEJXeGRQbGxwNHQtdEdWWWx6NkRkMzBqR3Fua0VYeFdfVHJxeXBNbjJmVmxYNmtHYVoza0phU1pIUDJITS1nWlZqdjAwSWNMTnplaGNIQXh3aTE3d2ZzZW80Ti1sYjlwSnBEeDJUcW1PdGNhbHdpUVZyZGVRXzI2WEQtMVk?oc=5",
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByZXoxRHYwRGVla1JiUWxJNWN0M0xqT0d0eGxUUGZJSk4zSEZBUDVuWkFRQzFJUm14WVRnUmJhWmR3Y29RSTZZVVdEZWFUM01rUlpZMklGOA?oc=5",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWlJ1ZTliR3RXcDYyME1xYnE3dEJFU3JLa1Y1Vm00UDVTRWZUTHZCWGFielJsRUFyOTFIRWpqcHJPdjdDZXMxQndvcUpvOHJpb0hMNzVySkp4ZXpHNEVqMWhuX1BNZ1VEamF1dG5xOEVmcWpCR2Nqa1NRRGhDMTQtWHdRX3N3dVBNQ1VhUkEtdmtWMEwyS1dSV2sybFlnZnR6RFdwSU5HclNJM1dhNlZ5QWpVcm9jTFJmRnlGTk1xYm84MnBjMmJraGZZeWNoZw?oc=5",
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmlYQjVVUnp6MXdOOVpvTXE3VTJ6NHRldGVweC1FTER3T1JhSXByZ1hVV2gxZmtFTzdWUWhpX3hUc0d6Y2lXWHRsZUZPSDlVQnRjUngwajFmSk84Wkh0OGxXTUc3cU9iRTlZNV92UWdMbGJ0Ui1oeW02UjNrUDRQQUttNVdLa2Fu?oc=5"
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmlYQjVVUnp6MXdOOVpvTXE3VTJ6NHRldGVweC1FTER3T1JhSXByZ1hVV2gxZmtFTzdWUWhpX3hUc0d6Y2lXWHRsZUZPSDlVQnRjUngwajFmSk84Wkh0OGxXTUc3cU9iRTlZNV92UWdMbGJ0Ui1oeW02UjNrUDRQQUttNVdLa2Fu?oc=5",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMWVzMHUxMGZwcnR5LUNvcFc2cUx2akRtTGpBSDVhMU5PaUYySTI5VmRrOENoVEdMMUl2bDhTckhKX0xWRDZ1M01tM2cxcnR1VlhlQ2JfWWJzMkhfY1NlS1lJRTdGOVVGbVFFV1pBMTFrWHZ4UjVQbF9Fb1dSQ3RpMC15VGVmWVd2c3YtN21qZFJQbHhaREtQQXc5ak5nSzBaTlJyVmtydDFtb0dJak4yNHJVQlBmUWVubWFYcGE0ZncxdktEeURZTGdn?oc=5",
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE5haVNWcXAta184Nms0cDNoaGZkZ3ptMlV0clJLSkU2T054ZDVTRXpqdEg2V0s5eGF1YS1nOHNwS29HSlVGYjdMUFFtOGtKNXhGTTMteXFkeFN1TW9WRjh3M3lpVHpxeW9jMXRrcmVfd3MxUQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYkhTQVB4R00xeURyc3dON3hiMGw2T0N4amtzSkw4SUdxQlVkRkgteWdSWEo0TEhlOWZ4enVkTzFQQnNkbmR6VkszUUZMZGF6YnFPdjBzcDUxWTV4ZTFWX0ZLejgyZ2FmRTkySERyVXlhRHcyWXg3Q2trOE5vNzNnWHQ5UG14cVYxQ3NNM3c4STBkUXVNU0FfSFVHTWtwdkIyb2t5ZEVOdFNvc2laSHdEQlF1c0c1ZGVlTjhUSndhUDlSdHYyNVRpN0NkRExKSmFvSUJsNlEzckhxOWFYT0sw?oc=5",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWEl1VXFVOGk0eWI4c0YtVXo4UFRreUVwY05YaTRwaHU3bFB5S2pSWnFDbVNvNVpLRVFwWHd5MzJEUjRkWDNQMW4xcWxxQm1JMzFSbVJNOXlJemstZHVNYl96LTdVaXpEbXBkVGpPVXpITEV0TTQ0N1Fqb1d5M0o2TnVCTnB4WmZseTk4WVpEY2hsc1ozaWphSDdSdE12U2M3eUExMTllOHpHSUFCWThj?oc=5",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPanNTRGk1NnQtYk05MGNWb08yZDZoZGVmOWlOdGZkWUNfSVg4d3h1eVRZRjhpSHZpS1JCN3JKN0lmOVQ0TEhoM1VpT1VzRzFuLU1HaTc5c1FoOWpEZXFDWVFnWnl2bTFGZFNUeDVFN0EzV0VHcXRzTHNnZ2h1TGhsczY3aU95ck5UTDlFUA?oc=5"
  ]
 }
